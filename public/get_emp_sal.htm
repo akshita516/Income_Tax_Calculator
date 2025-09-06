@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Get Employee Details</title>
+        <link rel="stylesheet" href="get_emp_sal.css">
+    </head>
+<body>
+   <script>
+        function func4() {
+            window.location.href = "home.htm";
+        }
+    </script>
+
+    <header class="header_design">
+        <button class="home_button" onClick="func4()" name="submit2">Home</button> 
+    </header>
+
+    <br><br><br>
+    <form  class = "form_design" method="post" action="get_emp_sal.php">
+        <label class="label_design" for="name">Your Employee Id:</label>
+        <input class="input_design" name="emp_id" id="empid" type="text">
+        <input class="submit_deign" type="submit" name="submit1" value="Get IT Details"> <br><br>
+    </form>
+
+       <!-- <button onClick="func4()" name="submit2">Home</button> <br><br> -->
+
+
+</body>
+</html>        

@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+  background-color: #f4f4f4;
+  background-image: url("INCOME TAX-3.png");
+  background-size:cover;
+  background-position: center;
+
+}
+
+.table_design
+{
+    border-color:#4CAF50;
+    border:0px #4CAF50;
+    border-collapse: collapse;
+    height:30px;
+    width: 100%;
+}
+
+.header_design {
+    background-color: #4CAF50;
+    color: white;
+    border-radius:5px;
+    height:auto;
+    width: 100%;
+}
+.container {
+    width: 30%;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-top: 50px;
+}
+.h3_design{
+    text-align: center;
+    color: #333;
+    position: relative;
+}
+label {
+    display: block;
+    margin: 10px 0 5px;
+}
+input[type="text"], input[type="submit"], button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 20px;
+    box-sizing: border-box;
+}
+
+.password_css
+{
+    width:100%;
+    padding:10px;
+    margin: 5px 0 20px;
+    box-sizing: border-box;
+}
+input[type="submit"], button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width=50%;
+}
+input[type="submit"]:hover, button:hover {
+    background-color: #4CAF50;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+table, th, td {
+    border: 1px solid #ddd;
+}
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: #f2f2f2;
+}
+.home-button {
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 10px;
+}
+.home-button button {
+    width: auto;
+}
+ 
